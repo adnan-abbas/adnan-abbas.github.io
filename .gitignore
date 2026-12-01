@@ -13,3 +13,6 @@ vendor
 .idea
 assets/pdf/*.log
 assets/pdf/*.synctex.gz
+
+# Tailored CV variants (kept private)
+cv/variants/

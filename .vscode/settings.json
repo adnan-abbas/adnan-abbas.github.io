@@ -13,7 +13,7 @@
     {
       "name": "tectonic",
       "command": "/opt/homebrew/bin/tectonic",
-      "args": ["--synctex", "--keep-logs", "--outdir", "%OUTDIR%", "%DOC_EXT%"],
+      "args": ["--outdir", "%OUTDIR%", "%DOC_EXT%"],
       "env": {}
     }
   ],

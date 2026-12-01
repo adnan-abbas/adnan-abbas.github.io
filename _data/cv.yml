@@ -65,12 +65,12 @@
           Jafri, <strong><u>Adnan Abbas</u></strong>, et al., “<a href="https://ieeexplore.ieee.org/document/9885031"><em>Neutrino:
           A Fast and Consistent Edge-based Cellular Control Plane</em></a>,” <em>in IEEE/ACM
           Transactions on Networking</em>, 2023.'
-    - title: Papers Under Review
+    - title: Papers in Preparation
       items:
         - "<strong><u>Adnan Abbas</u></strong>, Linda W. Chang, Lu Sun, Laura A. Libby,
           “<em>BRIDGE: Proactive Human–AI Collaboration for Behavior-Change Design</em>,”
-          manuscript under review for the <em>ACM Conference on Human Factors in Computing
-          Systems (CHI 2027)</em>."
+          manuscript in preparation for the <em>ACM Conference on Conversational User
+          Interfaces (CUI 2027)</em>."
     - title: Lightly Reviewed Papers (Workshops &amp; Posters)
       items:
         - 'Sangwook Lee, <strong><u>Adnan Abbas</u></strong>, Yan Chen, Sang Won Lee,
@@ -125,8 +125,8 @@
           experiment (N = 16).
         - Combined thematic analysis with mixed-effects modeling in R to examine quantitative
           metrics, identifying design tradeoffs between proactive guidance and user agency.
-        - Presented research progress and findings to stakeholders and prepared a full-paper
-          submission to CHI 2027.
+        - Presented research progress and findings to stakeholders; currently preparing a
+          full-paper submission to CUI 2027.
     - title: Educational Technology Engineer
       year: Jul 2022 – Jul 2023
       institution: Educative, Inc.
